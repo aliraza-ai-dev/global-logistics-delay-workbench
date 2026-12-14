@@ -1,0 +1,17 @@
+[
+  {
+    "scenario_name": "Baseline Operations",
+    "delay_add_days": 0.0,
+    "cost_mult": 1.0
+  },
+  {
+    "scenario_name": "Port Congestion & Fuel Spike",
+    "delay_add_days": 3.5,
+    "cost_mult": 1.22
+  },
+  {
+    "scenario_name": "Severe Weather & Air Closure",
+    "delay_add_days": 6.0,
+    "cost_mult": 1.4
+  }
+]

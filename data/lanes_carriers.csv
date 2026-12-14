@@ -1,0 +1,154 @@
+lane_id,corridor,transport_mode,carrier_tier,sla_transit_days,rate_per_kg_usd,carrier_reliability_idx
+LN-0001,Intra-Asia,Ocean Freight,Spot Broker,24.0,1.43,0.766
+LN-0002,Trans-Pacific,Air Cargo,Tier-1 Global,3.0,7.96,0.785
+LN-0003,North America,Road Freight,Spot Broker,5.0,3.36,1.093
+LN-0004,Asia-EU,Road Freight,Tier-1 Global,5.0,3.32,0.766
+LN-0005,Asia-EU,Road Freight,Spot Broker,5.0,3.24,0.704
+LN-0006,Asia-EU,Road Freight,Spot Broker,5.0,2.97,0.853
+LN-0007,Asia-EU,Air Cargo,Regional Specialist,3.0,8.12,0.721
+LN-0008,Trans-Pacific,Rail,Tier-1 Global,12.0,2.19,0.829
+LN-0009,Intra-Asia,Ocean Freight,Regional Specialist,24.0,1.75,0.985
+LN-0010,North America,Rail,Spot Broker,12.0,2.25,0.763
+LN-0011,North America,Ocean Freight,Regional Specialist,24.0,1.21,0.771
+LN-0012,Trans-Pacific,Road Freight,Tier-1 Global,5.0,2.95,
+LN-0013,Trans-Pacific,Ocean Freight,Tier-1 Global,24.0,1.7,0.949
+LN-0014,North America,Road Freight,Tier-1 Global,5.0,2.89,0.696
+LN-0015,Asia-EU,Rail,Regional Specialist,12.0,2.25,0.866
+LN-0016,Asia-EU,Road Freight,Spot Broker,5.0,2.79,0.867
+LN-0017,Asia-EU,Road Freight,Regional Specialist,5.0,2.97,0.883
+LN-0018,Trans-Pacific,Ocean Freight,Tier-1 Global,24.0,1.59,0.921
+LN-0019,Asia-EU,Ocean Freight,Regional Specialist,24.0,1.5,1.038
+LN-0020,North America,Ocean Freight,Spot Broker,24.0,1.4,0.763
+LN-0021,Trans-Pacific,Road Freight,Regional Specialist,5.0,3.16,0.8
+LN-0022,Intra-Asia,Road Freight,Regional Specialist,5.0,2.54,0.751
+LN-0023,Asia-EU,Ocean Freight,Tier-1 Global,24.0,1.67,0.782
+LN-0024,Intra-Asia,Ocean Freight,Tier-1 Global,24.0,1.53,0.529
+LN-0025,Asia-EU,Ocean Freight,Tier-1 Global,24.0,1.63,0.975
+LN-0026,Trans-Pacific,Air Cargo,Tier-1 Global,3.0,7.31,0.9
+LN-0027,Asia-EU,Ocean Freight,Spot Broker,24.0,1.51,0.875
+LN-0028,Asia-EU,Ocean Freight,Regional Specialist,24.0,1.6,0.839
+LN-0029,Asia-EU,Ocean Freight,Tier-1 Global,24.0,1.48,0.669
+LN-0030,North America,Air Cargo,Tier-1 Global,3.0,7.75,0.909
+LN-0031,Intra-Asia,Road Freight,Regional Specialist,5.0,3.0,0.562
+LN-0032,Asia-EU,Road Freight,Regional Specialist,5.0,3.35,0.992
+LN-0033,Trans-Pacific,Air Cargo,Tier-1 Global,3.0,8.5,0.518
+LN-0034,Intra-Asia,Air Cargo,Tier-1 Global,3.0,7.82,0.853
+LN-0035,Trans-Pacific,Road Freight,Regional Specialist,5.0,2.91,0.72
+LN-0036,Intra-Asia,Ocean Freight,Tier-1 Global,24.0,1.74,0.834
+LN-0037,Intra-Asia,Ocean Freight,Tier-1 Global,24.0,1.47,0.859
+LN-0038,Trans-Pacific,Ocean Freight,Regional Specialist,24.0,1.49,0.861
+LN-0039,Trans-Pacific,Ocean Freight,Tier-1 Global,24.0,1.66,0.845
+LN-0040,Trans-Pacific,Rail,Regional Specialist,12.0,2.12,0.937
+LN-0041,Intra-Asia,Ocean Freight,Tier-1 Global,24.0,1.52,0.764
+LN-0042,Asia-EU,Road Freight,Regional Specialist,5.0,3.1,0.91
+LN-0043,Intra-Asia,Rail,Tier-1 Global,12.0,2.36,
+LN-0044,Asia-EU,Road Freight,Tier-1 Global,5.0,2.71,0.892
+LN-0045,Trans-Pacific,Road Freight,Tier-1 Global,5.0,3.04,0.539
+LN-0046,Asia-EU,Road Freight,Spot Broker,5.0,2.82,0.802
+LN-0047,Asia-EU,Road Freight,Tier-1 Global,5.0,3.15,0.831
+LN-0048,Intra-Asia,Rail,Tier-1 Global,12.0,2.02,0.944
+LN-0049,Intra-Asia,Ocean Freight,Tier-1 Global,24.0,1.66,0.748
+LN-0050,Trans-Pacific,Air Cargo,Tier-1 Global,3.0,6.83,0.889
+LN-0051,Asia-EU,Road Freight,Tier-1 Global,5.0,2.87,0.728
+LN-0052,Intra-Asia,Ocean Freight,Spot Broker,24.0,1.26,0.759
+LN-0053,Intra-Asia,Road Freight,Regional Specialist,5.0,-2.5,0.719
+LN-0054,Asia-EU,Road Freight,Tier-1 Global,5.0,3.48,0.857
+LN-0055,North America,Road Freight,Tier-1 Global,5.0,2.88,0.928
+LN-0056,Trans-Pacific,Road Freight,Spot Broker,5.0,3.47,1.011
+LN-0057,Asia-EU,Ocean Freight,Regional Specialist,24.0,1.48,0.902
+LN-0058,Intra-Asia,Ocean Freight,Regional Specialist,24.0,1.52,1.079
+LN-0059,Trans-Pacific,Road Freight,Tier-1 Global,5.0,3.16,0.773
+LN-0060,Asia-EU,Road Freight,Tier-1 Global,5.0,3.37,
+LN-0061,Trans-Pacific,Rail,Regional Specialist,12.0,2.01,
+LN-0062,Trans-Pacific,Rail,Tier-1 Global,12.0,2.19,0.925
+LN-0063,Trans-Pacific,Air Cargo,Spot Broker,3.0,7.92,1.057
+LN-0064,Intra-Asia,Air Cargo,Spot Broker,3.0,5.95,0.848
+LN-0065,Trans-Pacific,Road Freight,Tier-1 Global,5.0,2.5,0.975
+LN-0066,Asia-EU,Road Freight,Spot Broker,5.0,3.17,0.693
+LN-0067,Asia-EU,Ocean Freight,Regional Specialist,24.0,1.7,0.792
+LN-0068,Trans-Pacific,Air Cargo,Spot Broker,3.0,7.64,0.654
+LN-0069,Intra-Asia,Ocean Freight,Tier-1 Global,24.0,1.71,0.892
+LN-0070,Intra-Asia,Road Freight,Regional Specialist,5.0,2.92,0.699
+LN-0071,Asia-EU,Ocean Freight,Regional Specialist,24.0,1.51,0.789
+LN-0072,North America,Ocean Freight,Tier-1 Global,24.0,1.51,0.889
+LN-0073,North America,Air Cargo,Spot Broker,3.0,7.71,0.92
+LN-0074,Intra-Asia,Rail,Tier-1 Global,12.0,2.72,0.709
+LN-0075,North America,Road Freight,Tier-1 Global,5.0,3.34,0.867
+LN-0076,Intra-Asia,Rail,Tier-1 Global,12.0,2.41,0.885
+LN-0077,Trans-Pacific,Road Freight,Spot Broker,5.0,2.76,0.801
+LN-0078,Asia-EU,Ocean Freight,Tier-1 Global,24.0,1.73,0.868
+LN-0079,North America,Road Freight,Regional Specialist,5.0,3.62,0.991
+LN-0080,Asia-EU,Air Cargo,Tier-1 Global,3.0,6.27,0.65
+LN-0081,Asia-EU,Rail,Tier-1 Global,12.0,2.54,0.854
+LN-0082,Intra-Asia,Ocean Freight,Tier-1 Global,24.0,1.23,0.606
+LN-0083,North America,Rail,Regional Specialist,12.0,2.21,0.767
+LN-0084,Asia-EU,Ocean Freight,Tier-1 Global,24.0,1.68,0.917
+LN-0085,Asia-EU,Air Cargo,Regional Specialist,3.0,8.16,0.871
+LN-0086,North America,Ocean Freight,Regional Specialist,24.0,1.2,0.733
+LN-0087,Trans-Pacific,Road Freight,Regional Specialist,5.0,2.57,0.993
+LN-0088,Trans-Pacific,Road Freight,Tier-1 Global,5.0,3.01,0.697
+LN-0089,Trans-Pacific,Road Freight,Spot Broker,5.0,2.55,0.72
+LN-0090,Asia-EU,Ocean Freight,Tier-1 Global,24.0,1.49,0.727
+LN-0091,Intra-Asia,Ocean Freight,Tier-1 Global,24.0,1.31,0.934
+LN-0092,North America,Road Freight,Tier-1 Global,5.0,3.22,0.915
+LN-0093,Asia-EU,Air Cargo,Regional Specialist,3.0,6.88,0.821
+LN-0094,Asia-EU,Road Freight,Spot Broker,5.0,2.64,
+LN-0095,Trans-Pacific,Ocean Freight,Tier-1 Global,24.0,1.49,
+LN-0096,North America,Road Freight,Spot Broker,5.0,3.31,0.845
+LN-0097,Asia-EU,Road Freight,Tier-1 Global,5.0,3.3,0.769
+LN-0098,Trans-Pacific,Road Freight,Spot Broker,5.0,2.67,0.858
+LN-0099,Trans-Pacific,Road Freight,Regional Specialist,5.0,3.02,0.705
+LN-0100,North America,Ocean Freight,Spot Broker,24.0,1.48,0.858
+LN-0101,North America,Ocean Freight,Tier-1 Global,24.0,1.46,0.67
+LN-0102,North America,Rail,Tier-1 Global,12.0,-2.5,0.8
+LN-0103,Intra-Asia,Ocean Freight,Tier-1 Global,24.0,-2.5,
+LN-0104,Trans-Pacific,Air Cargo,Regional Specialist,3.0,8.33,
+LN-0105,Asia-EU,Ocean Freight,Tier-1 Global,24.0,1.24,0.791
+LN-0106,Trans-Pacific,Road Freight,Tier-1 Global,5.0,2.77,0.666
+LN-0107,North America,Air Cargo,Regional Specialist,3.0,8.29,0.662
+LN-0108,North America,Road Freight,Tier-1 Global,5.0,3.33,0.665
+LN-0109,Trans-Pacific,Air Cargo,Regional Specialist,3.0,7.67,0.907
+LN-0110,Intra-Asia,Ocean Freight,Tier-1 Global,24.0,1.7,0.702
+LN-0111,Asia-EU,Rail,Spot Broker,12.0,2.58,0.551
+LN-0112,Intra-Asia,Road Freight,Spot Broker,5.0,3.55,0.974
+LN-0113,Asia-EU,Road Freight,Tier-1 Global,5.0,2.66,0.817
+LN-0114,Trans-Pacific,Air Cargo,Tier-1 Global,3.0,8.01,0.634
+LN-0115,Asia-EU,Air Cargo,Regional Specialist,3.0,5.91,0.787
+LN-0116,Asia-EU,Ocean Freight,Tier-1 Global,24.0,1.31,0.792
+LN-0117,Trans-Pacific,Rail,Spot Broker,12.0,2.11,0.769
+LN-0118,Trans-Pacific,Road Freight,Regional Specialist,5.0,3.58,0.677
+LN-0119,North America,Rail,Regional Specialist,12.0,2.73,0.757
+LN-0120,Trans-Pacific,Rail,Spot Broker,12.0,2.66,0.855
+LN-0121,Asia-EU,Ocean Freight,Tier-1 Global,24.0,1.4,0.865
+LN-0122,Intra-Asia,Ocean Freight,Spot Broker,24.0,1.72,0.793
+LN-0123,North America,Air Cargo,Tier-1 Global,3.0,7.48,0.705
+LN-0124,Intra-Asia,Air Cargo,Spot Broker,3.0,7.95,0.857
+LN-0125,Trans-Pacific,Ocean Freight,Regional Specialist,24.0,1.59,0.777
+LN-0126,Intra-Asia,Air Cargo,Regional Specialist,3.0,8.37,0.635
+LN-0127,Asia-EU,Road Freight,Tier-1 Global,5.0,2.54,0.818
+LN-0128,Intra-Asia,Ocean Freight,Regional Specialist,24.0,1.61,0.877
+LN-0129,Trans-Pacific,Road Freight,Regional Specialist,5.0,2.68,0.885
+LN-0130,Trans-Pacific,Rail,Tier-1 Global,12.0,2.82,0.579
+LN-0131,Trans-Pacific,Air Cargo,Spot Broker,3.0,7.22,0.972
+LN-0132,Intra-Asia,Ocean Freight,Spot Broker,24.0,1.31,0.973
+LN-0133,Intra-Asia,Rail,Spot Broker,12.0,2.42,0.809
+LN-0134,Intra-Asia,Air Cargo,Tier-1 Global,3.0,7.37,
+LN-0135,Intra-Asia,Road Freight,Regional Specialist,5.0,3.39,0.887
+LN-0136,Intra-Asia,Ocean Freight,Tier-1 Global,24.0,1.59,
+LN-0137,Asia-EU,Road Freight,Tier-1 Global,5.0,3.09,0.999
+LN-0138,Trans-Pacific,Air Cargo,Tier-1 Global,3.0,7.5,0.715
+LN-0139,North America,Ocean Freight,Spot Broker,24.0,1.59,0.935
+LN-0140,Asia-EU,Road Freight,Regional Specialist,5.0,3.28,0.767
+LN-0141,North America,Road Freight,Tier-1 Global,5.0,3.26,1.017
+LN-0142,North America,Road Freight,Spot Broker,5.0,3.18,0.847
+LN-0143,Trans-Pacific,Air Cargo,Regional Specialist,3.0,-2.5,0.689
+LN-0144,Asia-EU,Air Cargo,Regional Specialist,3.0,6.83,0.628
+LN-0145,North America,Air Cargo,Tier-1 Global,3.0,6.68,0.741
+LN-0146,Asia-EU,Road Freight,Spot Broker,5.0,2.98,0.996
+LN-0147,Asia-EU,Road Freight,Spot Broker,5.0,3.0,0.889
+LN-0148,Trans-Pacific,Air Cargo,Regional Specialist,3.0,6.47,0.782
+LN-0149,North America,Road Freight,Tier-1 Global,5.0,3.37,0.98
+LN-0150,North America,Rail,Regional Specialist,12.0,2.61,0.755
+LN-0001,Intra-Asia,Ocean Freight,Spot Broker,24.0,1.43,0.766
+LN-0016,Asia-EU,Road Freight,Spot Broker,5.0,2.79,0.867
+LN-0063,Trans-Pacific,Air Cargo,Spot Broker,3.0,7.92,1.057
